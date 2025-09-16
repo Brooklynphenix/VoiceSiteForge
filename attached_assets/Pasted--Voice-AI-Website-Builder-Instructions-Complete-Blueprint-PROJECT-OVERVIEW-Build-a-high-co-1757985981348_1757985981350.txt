@@ -1,0 +1,606 @@
+# Voice AI Website Builder Instructions - Complete Blueprint
+
+## PROJECT OVERVIEW
+Build a high-converting landing page funnel for Nine Nine SBS selling Voice AI services to HVAC contractors. The funnel should emphasize speed-to-lead, human-like AI conversations, and revenue recovery from missed calls.
+
+## BRAND GUIDELINES
+
+### Colors
+- Primary: #FF6B35 (Orange)
+- Secondary: #002366 (Navy Blue)
+- Accent: #AA5345 (Burgundy)
+- Background: #FCFCFC (Off-white)
+- Text: #002366 (Navy) on light, White on dark
+
+### Typography
+- Headlines: Bold, Sans-serif (Montserrat or similar)
+- Body: Regular, Sans-serif (Open Sans or similar)
+- CTAs: Bold, slightly larger than body text
+
+### Design Principles
+- Clean, professional, modern
+- High contrast for readability
+- Mobile-first responsive design
+- Fast loading (optimize all images)
+- Plenty of white space
+
+---
+
+## PAGE 1: MAIN LANDING PAGE
+
+### HEADER SECTION
+```
+Navigation Bar:
+- Logo: "Nine Nine SBS" (left aligned)
+- Phone: "See Live Demo: 1-800-XXX-XXXX" (right aligned, clickable)
+- Sticky header on scroll
+```
+
+### HERO SECTION [Full Width, Navy Blue Background]
+
+**Pre-Headline** (Small text, orange color):
+```
+FOR HVAC CONTRACTORS WHO ARE TIRED OF LOSING $8,000+ WEEKLY TO VOICEMAIL
+```
+
+**Main Headline** (Extra large, white text, centered):
+```
+Your Competitors Use Robots That Say 
+"Press 1 For Service"
+
+Your AI Has Real Conversations 
+And Books Jobs At 2 AM
+```
+
+**Subheadline** (Medium text, light gray):
+```
+Watch how our Voice AI just booked a $3,500 AC repair in 47 seconds 
+while the owner was asleep (and it sounds exactly like him)
+```
+
+**Video Container** (16:9 ratio, rounded corners):
+```
+[Embed video with play button overlay]
+Caption: "🔊 Turn on sound to hear the difference"
+```
+
+**CTA Button** (Large, orange background, white text):
+```
+See Your Custom AI Voice In Action
+→ 3-Minute Demo (No Pitch, Just Proof)
+```
+
+**Trust Bar** (Small text, icons):
+```
+🛡️ Powered by Assistable.ai + Closebot Technology
+🏆 Only 5 HVAC Companies Accepted Per City
+📍 Currently Serving: Atlanta | Charleston | Nashville
+```
+
+---
+
+### PROBLEM SECTION [White Background]
+
+**Section Headline** (Large, centered, navy text):
+```
+Every Night While You Sleep, Your Phone Rings With 
+$500-$1,500 Emergency Calls
+```
+
+**Subheadline** (Medium, centered, gray text):
+```
+And Every Morning, You Listen To Voicemails From 
+Customers Who Already Hired Someone Else
+```
+
+**Interactive Calculator Widget** [Bordered box with shadow]:
+```
+Title: "Calculate Your Lost Revenue"
+
+Input Fields:
+- Average Job Value: [Slider: $300-$2000, default $800]
+- Calls Per Week: [Slider: 10-100, default 50]
+- Estimated Miss Rate: [Slider: 10%-40%, default 27%]
+
+Dynamic Display (Large, Orange text):
+YOU'RE LOSING: $10,800/week
+
+Subtext (Red):
+That's $561,600 annually going to competitors
+```
+- Formula: (job value x miss rate %) x Job vlaue = "You're losing" 
+- annual total formula ("you're losing x 52)
+
+**Pain Points Grid** [2x2 grid, each with icon]:
+```
+❌ Emergency Call → Voicemail → Lost $3,500 job
+❌ Weekend Call → No Answer → Lost Customer Forever
+❌ Price Question → Can't Respond → They Call Competitor
+❌ Referral Call → Missed → Lost Trust & Future Business
+```
+
+---
+
+### TRANSFORMATION SECTION [Light Gray Background]
+
+**Headline** (Large, centered):
+```
+What If Your Phone System Was Smarter Than Your Best CSR?
+```
+
+**Before/After Comparison Table**:
+```
+Create two-column table with contrasting colors:
+Left column (Red header): "Without Voice AI"
+Right column (Green header): "With Voice AI"
+
+Row 1: 47-hour response | 47-second response
+Row 2: Voicemail = lost customer | Instant conversation
+Row 3: $8,000+ weekly losses | $0 missed opportunities
+Row 4: Robotic answering service | Sounds exactly like YOU
+Row 5: "Call back during hours" | Books jobs 24/7/365
+```
+
+---
+
+### SOLUTION SECTION [White Background]
+
+**Headline** (Large, centered):
+```
+Introducing The Only Voice AI That Actually Sounds Human
+(Because It's Trained To Sound Like You)
+```
+
+**Three-Column Feature Grid** [Equal width, icon on top]:
+
+**Column 1**:
+```
+Icon: 🎙️ 
+Title: Your Voice, Your Accent
+Description:
+• We clone your actual voice pattern
+• Customers think they're talking to you
+• Regional accent matching included
+• Adjusts tone for emergency vs routine
+```
+
+**Column 2**:
+```
+Icon: 🧠
+Title: Knows Your Business
+Description:
+• Trained on your exact pricing
+• Understands HVAC terminology
+• Handles complex technical questions
+• Books accurate appointments
+```
+
+**Column 3**:
+```
+Icon: 💰
+Title: Never Miss Money Again
+Description:
+• 24/7/365 availability
+• Instant lead response
+• Real-time calendar booking
+• Automatic follow-up sequences
+```
+
+---
+
+### PROOF SECTION [Navy Background]
+
+**Headline** (Large, white, centered):
+```
+Don't Believe It? Listen To These Real Calls
+```
+
+**Audio Player Gallery** [4 boxes in grid]:
+```
+1. "Midnight Emergency" [2:34] ▶️
+   Caption: AC died, booked $3,500 repair
+
+2. "Price Shopper" [1:47] ▶️
+   Caption: Converted comparison shopper
+
+3. "Technical Question" [3:12] ▶️
+   Caption: Explained SEER ratings perfectly
+
+4. "Spanish Speaker" [2:08] ▶️
+   Caption: Seamlessly switched languages
+```
+
+**Live Demo Widget** [Orange bordered box]:
+```
+Headline: "Try It Yourself Right Now"
+Phone Number: 1-800-XXX-XXXX (Large, clickable)
+Subtext: "Call and ask any HVAC question"
+Live Transcript Window: [Shows real-time text]
+```
+
+---
+
+### ROI SECTION [White Background]
+
+**Headline** (Large, centered):
+```
+The Math Is Undeniable
+```
+
+**Visual ROI Display** [Use graphics/charts]:
+```
+Your Investment: $997/month
+━━━━━━━━━━━━━━━━━━━━━
+Jobs Saved Monthly: 15 minimum
+Average Job Value: $800
+Revenue Recovered: $12,000/month
+━━━━━━━━━━━━━━━━━━━━━
+YOUR ROI: 1,203% Monthly
+
+Visual Bar Chart:
+Breakeven: ▓ (1.2 jobs)
+Typical: ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (15 jobs)
+Best: ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (40 jobs)
+```
+
+---
+
+### PRICING SECTION [Light Gray Background]
+
+**Headline** (Large, centered):
+```
+Choose Your Growth Path
+```
+
+**Two-Column Pricing Cards** [With shadows and hover effects]:
+
+**Card 1 - Voice First System**:
+```
+Background: White
+Border: 2px solid gray
+Price: $997/month (Large, bold)
+─────────────────
+✓ Assistable.ai Voice AI
+✓ Voice cloning setup
+✓ Real-time scheduling
+✓ Unlimited calls included
+✓ $0.14/min (30% below market)
+✓ 48-hour setup guarantee
+✓ Email support
+
+Button: [Start Voice First →]
+Color: Orange
+```
+
+**Card 2 - Complete Domination** [Add "POPULAR" badge]:
+```
+Background: White with orange border
+Border: 3px solid orange
+Badge: "ONLY 2 SPOTS LEFT"
+Price: $1,997/month (Large, bold)
+─────────────────
+✓ Everything in Voice First PLUS:
+✓ Closebot.ai integration
+✓ Full CRM system setup
+✓ Done-for-you implementation
+✓ Weekly optimization calls
+✓ Priority phone support
+✓ Custom workflow design
+
+Button: [Apply for Complete →]
+Color: Orange (larger)
+```
+
+---
+
+### FAQ SECTION [White Background]
+
+**Headline** (Large, centered):
+```
+Common Questions
+```
+
+**Accordion Style Q&A** [Click to expand]:
+
+```
+Q: Will customers know it's AI?
+A: Most won't. It sounds like you, uses your terminology, and handles conversations naturally. If asked directly, it identifies as your "assistant" working after hours.
+
+Q: What if it makes mistakes?
+A: It's 94% accurate. Complex calls route to you immediately. Every call is recorded for quality. We optimize weekly based on real conversations.
+
+Q: How fast is setup really?
+A: 48 hours for basic, 5 days for full voice cloning. We handle everything technical. You just provide business information and a voice sample.
+
+Q: What makes you different from answering services?
+A: Answering services use humans reading scripts. Our AI understands context, books appointments in real-time, and sounds exactly like you. Plus it costs 70% less.
+
+Q: Can I hear it before buying?
+A: Yes! Book a 3-minute demo below to hear it live, or call our demo line right now at 1-800-XXX-XXXX.
+```
+
+---
+
+### URGENCY SECTION [Navy Background]
+
+**Headline** (Large, white, centered):
+```
+We Only Accept 5 HVAC Companies Per City
+(Exclusive Territory Rights)
+```
+
+**Availability Map/List** [Visual representation]:
+```
+Create visual cards or map showing:
+
+🟢 Atlanta: 2 spots remaining
+🟢 Charleston: 3 spots remaining
+🔴 Nashville: 1 spot remaining
+⛔ Charlotte: FULL (Waitlist Only)
+🟢 Savannah: 4 spots remaining
+🟡 Columbia: 2 spots remaining
+```
+
+---
+
+### FINAL CTA SECTION [Orange Background]
+
+**Headline** (Large, white, centered):
+```
+Every Hour You Wait, Another Emergency Call Goes to Voicemail
+And Another $800 Goes to Your Competitor
+```
+
+**Two-Button Choice** [Side by side]:
+```
+Button 1: [See 3-Minute Demo]
+Subtext: No pitch, just proof
+Color: White background, orange text
+
+Button 2: [Book Strategy Call]
+Subtext: For serious buyers only
+Color: Navy background, white text
+```
+
+---
+
+### FOOTER [Dark Gray Background]
+
+```
+Column 1: Company
+- About Nine Nine SBS
+- Success Stories
+- Contact Us
+
+Column 2: Resources
+- HVAC Marketing Guide
+- ROI Calculator
+- Blog
+
+Column 3: Legal
+- Privacy Policy
+- Terms of Service
+- Refund Policy
+
+Column 4: Contact
+- Phone: 1-800-XXX-XXXX
+- Email: support@nineninesbs.com
+- Hours: 24/7 AI Support
+
+Copyright © 2025 Nine Nine SBS LLC. All rights reserved.
+```
+
+---
+
+## PAGE 2: DEMO BOOKING PAGE
+
+### Header
+```
+Logo only, no navigation
+```
+
+### Main Content [Centered, max-width 600px]
+
+**Headline**:
+```
+Your 3-Minute Custom Demo Is Ready
+```
+
+**Subheadline**:
+```
+See exactly how AI will answer YOUR business calls
+```
+
+**Form Container** [White box with shadow]:
+```
+Title: "Tell Us About Your Business"
+
+Fields (all required):
+1. Business Name [text input]
+2. Your Name [text input]
+3. Phone Number [phone input with validation]
+4. City/Service Area [dropdown or text]
+5. Current Monthly Call Volume [dropdown: <50, 50-100, 100-200, 200+]
+6. Biggest Phone Challenge [dropdown]:
+   - Missing after-hours calls
+   - Slow response times
+   - Can't handle call volume
+   - Need better lead qualification
+   - Other
+
+Submit Button: [Get My Demo Now →]
+```
+
+**Below Form**:
+```
+✓ We'll call you within 2 minutes
+✓ You'll hear our AI in action
+✓ We'll answer your questions
+✓ No pitch unless you ask for it
+```
+
+---
+
+## PAGE 3: APPLICATION PAGE (Complete Domination Package)
+
+### Qualifying Form [Progressive disclosure]:
+
+**Step 1: Business Info**
+```
+- Company Name
+- Years in Business
+- Number of Technicians
+- Service Area Coverage
+```
+
+**Step 2: Financial Qualification**
+```
+- Monthly Revenue Range [dropdown]
+- Average Job Value
+- Current Marketing Spend
+- Growth Goal This Year
+```
+
+**Step 3: Readiness Assessment**
+```
+- When do you want to start? [dropdown]
+- Who makes decisions? [you alone/with partner/committee]
+- What's your biggest growth challenge?
+- Why interested in AI specifically?
+```
+
+---
+
+## PAGE 4: CALENDAR BOOKING
+
+**Integration**: Use Calendly or GoHighLevel calendar
+
+**Settings**:
+- 30-minute slots
+- Show next 5 business days only
+- Buffer time: 15 minutes between
+- Timezone detection enabled
+- Confirmation email automatic
+
+---
+
+## PAGE 5: THANK YOU PAGE
+
+**Headline**:
+```
+Perfect! Your Demo Is Confirmed
+```
+
+**Content Box**:
+```
+✓ Check your email for details
+✓ Add to your calendar (button)
+✓ Text confirmation sent
+
+What Happens Next:
+1. We'll call at your scheduled time
+2. Live AI demonstration (3 minutes)
+3. Q&A if you want
+4. No pressure, just proof
+```
+
+**Referral Incentive**:
+```
+Know another HVAC owner who needs this?
+Refer them and get $500 when they sign up
+[Share This Opportunity]
+```
+
+---
+
+## TECHNICAL REQUIREMENTS
+
+### Performance
+- Page load speed: <2 seconds
+- Mobile responsive (test all devices)
+- ADA compliant (alt text, contrast ratios)
+- SSL certificate required
+
+### Tracking Setup
+```html
+<!-- Facebook Pixel -->
+<script>
+  !function(f,b,e,v,n,t,s)...
+  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+
+<!-- Conversion Tracking Events -->
+- Demo Request: fbq('track', 'Lead');
+- Application Submit: fbq('track', 'CompleteRegistration');
+- Pricing View: fbq('track', 'ViewContent');
+```
+
+### Forms Integration
+- Connect to GoHighLevel CRM
+- Instant SMS notification on submission
+- Add to email automation sequence
+- Tag based on package interest
+
+### A/B Testing Elements
+1. Headline variations
+2. CTA button text/color
+3. Video vs static image
+4. Pricing display format
+5. Form fields required
+
+---
+
+## MOBILE OPTIMIZATION CHECKLIST
+
+- [ ] Thumb-friendly button sizes (min 44px height)
+- [ ] Click-to-call phone numbers
+- [ ] Simplified navigation (hamburger menu)
+- [ ] Vertical stacking of columns
+- [ ] Larger font sizes (min 16px body)
+- [ ] Reduced form fields on mobile
+- [ ] Swipeable testimonials/audio players
+- [ ] Sticky CTA button on mobile scroll
+
+---
+
+## LAUNCH CHECKLIST
+
+### Pre-Launch
+- [ ] Test all forms
+- [ ] Check mobile responsiveness
+- [ ] Verify tracking codes
+- [ ] Test page speed
+- [ ] Review all copy for typos
+- [ ] Set up email automations
+- [ ] Configure SMS responses
+- [ ] Test calendar booking
+- [ ] Verify SSL certificate
+
+### Post-Launch  
+- [ ] Monitor form submissions
+- [ ] Check tracking data
+- [ ] Test conversion flow
+- [ ] Gather initial feedback
+- [ ] Monitor page speed
+- [ ] Start A/B tests
+
+---
+
+## NOTES FOR AI BUILDER
+
+1. Use high-contrast colors for accessibility
+2. Implement lazy loading for images/videos
+3. Add micro-animations on scroll (subtle)
+4. Include exit-intent popup with special offer
+5. Make phone numbers clickable on all devices
+6. Add social proof notifications (optional)
+7. Implement smooth scrolling between sections
+8. Use webp format for images when possible
+9. Add schema markup for local SEO
+10. Include meta descriptions for all pages
+
+This completes the website build instructions. Follow this blueprint exactly for optimal conversion rates.
